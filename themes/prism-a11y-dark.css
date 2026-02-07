@@ -57,6 +57,7 @@ pre[class*="language-"] {
 	color: #fefefe;
 }
 
+.token.tag-id,
 .token.property,
 .token.tag,
 .token.constant,
@@ -65,6 +66,7 @@ pre[class*="language-"] {
 	color: #ffa07a;
 }
 
+.token.null,
 .token.boolean,
 .token.number {
 	color: #00e0e0;
@@ -75,7 +77,8 @@ pre[class*="language-"] {
 .token.string,
 .token.char,
 .token.builtin,
-.token.inserted {
+.token.inserted,
+.token.unit {
 	color: #abe338;
 }
 
@@ -83,19 +86,25 @@ pre[class*="language-"] {
 .token.entity,
 .token.url,
 .language-css .token.string,
+.language-scss .token.string,
 .style .token.string,
-.token.variable {
+.token.variable,
+.token.placeholder {
 	color: #00e0e0;
 }
 
 .token.atrule,
+.token.atrule-id,
 .token.attr-value,
 .token.class-name,
 .token.function {
 	color: #ffd700;
 }
 
-.token.keyword {
+.token.keyword,
+.token.control, 
+.token.directive, 
+.token.statement {
 	color: #00e0e0;
 }
 
