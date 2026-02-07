@@ -90,6 +90,7 @@ pre[class*="language-"] {
 
 .token.atrule,
 .token.attr-value,
+.token.class-name,
 .token.function {
 	color: #ffd700;
 }
