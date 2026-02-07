@@ -102,8 +102,8 @@ pre[class*="language-"] {
 }
 
 .token.keyword,
-.token.control, 
-.token.directive, 
+.token.control,
+.token.directive,
 .token.statement {
 	color: #00e0e0;
 }
